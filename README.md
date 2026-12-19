@@ -1,10 +1,22 @@
 ![Rohit Raj Singh Chauhan · Software developer · M.Tech at IIT Guwahati](./profile.svg)
 
-I build AI applications that work with language and images. My projects range from finding the policy behind a banking answer to reading text on street signs.
+**Software Engineer at HCLTech · AI full-stack development · M.Tech in Data Science, IIT Guwahati**
 
-**[Try the banknote classifier ↗](https://rohitchauhan18.github.io/machine-learning-projects/)**　·　[Watch the banking demo (MP4)](https://github.com/RohitChauhan18/card-service-desk/blob/main/Card-Service-Desk-Demo.mp4)
+I build AI applications from the user interface down to the APIs and data pipelines. At HCLTech, I’ve worked on document retrieval, natural-language analytics and event processing with Kafka.
 
-## Featured project
+**[Try Quant Lab](https://rohitchauhan18.github.io/rohit-quant-lab/)** · [Explore the system design](https://github.com/RohitChauhan18/rohit-quant-lab/blob/main/docs/architecture.md) · [Watch the banking demo (MP4)](https://github.com/RohitChauhan18/card-service-desk/blob/main/Card-Service-Desk-Demo.mp4)
+
+## Featured projects
+
+### [Rohit’s Quant Lab](https://github.com/RohitChauhan18/rohit-quant-lab)
+
+Can a forecast get the direction right and still miss the size of the move? In the [browser demo](https://rohitchauhan18.github.io/rohit-quant-lab/), open **Forecast → 5D** for LUM-X. The model beat the direction baseline by one prediction, but predicting no change produced a smaller average error.
+
+The demo uses 22 fictional instruments. The full application adds account-based watchlists, cached forecasts and a LangGraph workflow that links each report to the underlying data. Automated tests compare browser and Python results across **66 instrument and horizon combinations**.
+
+[Architecture diagram](https://github.com/RohitChauhan18/rohit-quant-lab/blob/main/docs/architecture.png) · [Research request flow](https://github.com/RohitChauhan18/rohit-quant-lab/blob/main/docs/research-flow.png) · [Run the full stack](https://github.com/RohitChauhan18/rohit-quant-lab#docker-compose)
+
+`JavaScript` · `FastAPI` · `LangGraph` · `PostgreSQL` · `Redis` · `Docker`
 
 ### [Card Service Desk](https://github.com/RohitChauhan18/card-service-desk)
 
