@@ -1,16 +1,23 @@
-# Hi, I'm Rohit Chauhan
+![Rohit Raj Singh Chauhan · Software developer · M.Tech at IIT Guwahati](./profile.svg)
 
-M.Tech at IIT Guwahati · Natural language processing, computer vision and AI applications
+I build AI applications that work with language and images. My projects range from finding the policy behind a banking answer to reading text on street signs.
 
-I build tools that connect models to everyday workflows. My [Card Service Desk demo](https://github.com/RohitChauhan18/card-service-desk/blob/main/Card-Service-Desk-Demo.mp4) follows a banking question from the user interface to the policy evidence behind the answer.
+**[Try the banknote classifier ↗](https://rohitchauhan18.github.io/machine-learning-projects/)**　·　[Watch the banking demo (MP4)](https://github.com/RohitChauhan18/card-service-desk/blob/main/Card-Service-Desk-Demo.mp4)
 
-[Try my live banknote classifier](https://rohitchauhan18.github.io/machine-learning-projects/) · Change four image features and watch the model update its prediction in your browser.
+## Featured project
 
-## Selected work
+### [Card Service Desk](https://github.com/RohitChauhan18/card-service-desk)
 
-| Project | What to explore |
-| --- | --- |
-| [Card Service Desk](https://github.com/RohitChauhan18/card-service-desk) | Evidence-backed answers, transactional service requests and evaluation traces |
-| [Python tools and voice assistant](https://github.com/RohitChauhan18/ai-agents) | AST-based code review and a Twilio speech workflow |
-| [Signboard recognition](https://github.com/RohitChauhan18/computer-vision) | Text detection, recognition and transliteration |
-| [Machine learning coursework](https://github.com/RohitChauhan18/machine-learning-projects) | Banknote classification, a bilingual dictionary and article bias prediction |
+Ask a question about a synthetic account, follow the citations to the relevant policy, or open a service request. The assistant checks its evidence before replying.
+
+**38 of 39 scenarios passed** with both search methods. [See the benchmark and the missed case →](https://github.com/RohitChauhan18/card-service-desk#search-benchmarks)
+
+`React`　`FastAPI`　`LangGraph`　`MiniLM`
+
+## More projects
+
+| Project | What you can explore |
+| :--- | :--- |
+| [Banknote Lab](https://rohitchauhan18.github.io/machine-learning-projects/) | Change four image features and see a logistic regression model update its prediction. [Training code](https://github.com/RohitChauhan18/machine-learning-projects/blob/main/docs/train.py) |
+| [AI agents](https://github.com/RohitChauhan18/ai-agents) | Review Python changes with syntax trees or follow a voice call through signed Twilio webhooks. |
+| [Signboard recognition](https://github.com/RohitChauhan18/computer-vision) | Explore three notebooks covering text detection, recognition and transliteration. |
