@@ -11,6 +11,6 @@ I build tools that connect models to everyday workflows. My [Card Service Desk d
 | Project | What to explore |
 | --- | --- |
 | [Card Service Desk](https://github.com/RohitChauhan18/card-service-desk) | Evidence-backed answers, transactional service requests and evaluation traces |
-| [Python tools and voice assistant](https://github.com/RohitChauhan18/ai-agents | AST-based code review and a Twilio speech workflow |
-| [Signboard recognition](https://github.com/RohitChauhan18/computer-vision | Text detection, recognition and transliteration |
-| [Machine learning coursework](https://github.com/RohitChauhan18/machine-learning-projects | Banknote classification, a bilingual dictionary and article bias prediction |
+| [Python tools and voice assistant](https://github.com/RohitChauhan18/ai-agents) | AST-based code review and a Twilio speech workflow |
+| [Signboard recognition](https://github.com/RohitChauhan18/computer-vision) | Text detection, recognition and transliteration |
+| [Machine learning coursework](https://github.com/RohitChauhan18/machine-learning-projects) | Banknote classification, a bilingual dictionary and article bias prediction |
